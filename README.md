@@ -30,9 +30,20 @@
 		{
 		background-color:grey;
 		display:grid; 
-		grid-template-columns:250px 250px; 
-		gap:150px;
+		grid-template-columns:50% 50%; 
+		gap:5px;
 		}
+		#one
+		{ 
+		background-color:skyblue;
+		border-radius:30px;
+		font-size:20px;
+		text-align:center;
+		padding:80px;
+		width:550px;
+		margin-left:45px;
+		}
+
 		
 	</style>
 </head>
@@ -46,16 +57,22 @@
 <h2>Our Courses</h2>
 
 <div>
-<p style="background-color:skyblue; text-align:center; padding:130px; border-radius:30px;">DCA
-DIPLOMA IN COMPUTER APPLICATION</p>
+<p id="one"><b>DCA</b> <br><br> COURE IN COMPUTER APPLICATION</p>
 
-<p style="background-color:skyblue; text-align:center; padding:130px; border-radius:30px;">CAA</p>
+<p id="one"><b>CAA</b> <br><br> COMPUTER APPLICATIONS ASSOCIATE</p>
 
-<p style="background-color:skyblue; text-align:center; padding:130px; border-radius:30px;">O LEVEL</p>
+<p id="one"><b>O LEVEL</b> <br><br> FOUNDATION COURSE IN IT</p>
 
-<p style="background-color:skyblue; text-align:center; padding:130px; border-radius:30px;">IT ASSISTANT</p>
+<p id="one"><b>IT ASSISTANT</b> <br><br> OFFICE & IT SKILLS</p>
 
 </div>
+
+
+
+
+
+</body>
+</html>
 
 
 
